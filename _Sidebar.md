@@ -1,0 +1,1 @@
+## [Setup Binance API](https://github.com/gschurck/tradoge/wiki#setup-binance-api)
