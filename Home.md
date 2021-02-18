@@ -1,4 +1,4 @@
-# TraDOGE wiki !
+# TraDOGE Wiki
 
 ## Setup Binance API
 
